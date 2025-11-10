@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obey Murwira - Data Science Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+    <!-- Mobile Menu Button -->
+    <button id="mobile-menu-btn" class="lg:hidden fixed top-4 left-4 z-50 bg-blue-600 text-white p-3 rounded-lg shadow-lg">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <!-- Sidebar -->
+    <nav id="sidebar" class="fixed left-0 top-0 h-full w-64 bg-gray-900 text-white transform -translate-x-full lg:translate-x-0 transition-transform duration-300 z-40">
+        <div class="p-6">
+            <div class="text-center mb-8">
+                <div class="w-24 h-24 bg-blue-600 rounded-full mx-auto mb-4 flex items-center justify-center text-2xl font-bold">
+                    OM
+                </div>
+                <h2 class="text-xl font-bold">Obey Murwira</h2>
+            </div>
+            
+            <ul class="space-y-2">
+                <li><a href="#home" class="nav-link block py-3 px-4 rounded hover:bg-gray-800 transition-colors"><i class="fas fa-home mr-3"></i>Home</a></li>
+                <li><a href="#about" class="nav-link block py-3 px-4 rounded hover:bg-gray-800 transition-colors"><i class="fas fa-user mr-3"></i>About</a></li>
+                <li><a href="#education" class="nav-link block py-3 px-4 rounded hover:bg-gray-800 transition-colors"><i class="fas fa-graduation-cap mr-3"></i>Education</a></li>
+                <li><a href="#skills" class="nav-link block py-3 px-4 rounded hover:bg-gray-800 transition-colors"><i class="fas fa-code mr-3"></i>Skills</a></li>
+                <li><a href="#projects" class="nav-link block py-3 px-4 rounded hover:bg-gray-800 transition-colors"><i class="fas fa-project-diagram mr-3"></i>Projects</a></li>
+                <li><a href="#contact" class="nav-link block py-3 px-4 rounded hover:bg-gray-800 transition-colors"><i class="fas fa-envelope mr-3"></i>Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="lg:ml-64 min-h-screen">
+        <!-- Home Section -->
+        <section id="home" class="min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-600 to-purple-700 text-white">
+            <div class="max-w-6xl mx-auto px-6">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="text-center md:text-left">
+                        <h1 class="text-4xl md:text-6xl font-bold mb-6 animate-fade-in">Welcome!</h1>
+                        <h2 class="text-2xl md:text-3xl mb-4 animate-slide-up">I'm Obey Murwira</h2>
+                        <p class="text-xl mb-6 animate-slide-up">Data Science & Informatics Graduate</p>
+                        <p class="text-lg mb-8 animate-slide-up">Passionate about transforming data into actionable insights and building intelligent solutions that make a real difference.</p>
+                        <button class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors animate-bounce-in">
+                            View My Work
+                        </button>
+                    </div>
+                    <div class="text-center">
+                        <img src="static/images/obie.jpg" alt="Obey Murwira" class="w-80 h-80 rounded-full mx-auto shadow-2xl border-4 border-white object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 px-6">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">About Me</h2>
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <p class="text-lg text-gray-600 mb-6">
+                            Recent graduate from Midlands State University with a degree in Data Science and Informatics. 
+                            I'm passionate about using data to solve real-world problems and create meaningful impact.
+                        </p>
+                        <p class="text-lg text-gray-600 mb-6">
+                            My expertise spans machine learning, statistical analysis and data visualization, 
+                            with a strong foundation in programming and database management.
+                        </p>
+                        <div class="flex space-x-4">
+                            <a href="https://www.linkedin.com/search/results/people/?keywords=obey" target="_blank" class="text-blue-600 hover:text-blue-800 text-2xl"><i class="fab fa-linkedin"></i></a>
+                            <a href="https://github.com/Murwira" target="_blank" class="text-gray-800 hover:text-gray-600 text-2xl"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-lg">
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">Quick Facts</h3>
+                        <ul class="space-y-3 text-gray-600">
+                            <li><i class="fas fa-map-marker-alt text-blue-600 mr-3"></i>Gweru, Zimbabwe</li>
+                            <li><i class="fas fa-university text-blue-600 mr-3"></i>Midlands State University</li>
+                            <li><i class="fas fa-graduation-cap text-blue-600 mr-3"></i>Data Science & Informatics</li>
+                            <li><i class="fas fa-calendar text-blue-600 mr-3"></i>Recent Graduate</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="py-20 px-6 bg-gray-100">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Education</h2>
+                <div class="bg-white rounded-lg shadow-lg p-8">
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-blue-600 text-white p-3 rounded-full">
+                            <i class="fas fa-graduation-cap text-xl"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-bold text-gray-800 mb-2">Bachelor's Degree in Data Science and Informatics</h3>
+                            <p class="text-blue-600 font-semibold mb-2">Midlands State University, Gweru</p>
+                            <p class="text-gray-600 mb-4">Recent Graduate</p>
+                            <p class="text-gray-700">
+                                Comprehensive program covering statistical analysis, machine learning, database systems, 
+                                programming and data visualization techniques.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-20 px-6">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Skills</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                        <i class="fas fa-chart-line text-4xl text-blue-600 mb-4"></i>
+                        <h3 class="text-xl font-bold mb-4">Data Analysis</h3>
+                        <ul class="space-y-2 text-left">
+                            <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-3"></i>Python</li>
+                            <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-3"></i>R</li>
+                            <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-3"></i>SQL</li>
+                            <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-3"></i>SPSS</li>
+                            <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-3"></i>Power BI</li>
+                            <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-3"></i>MS 365</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                        <i class="fas fa-brain text-4xl text-purple-600 mb-4"></i>
+                        <h3 class="text-xl font-bold mb-4">Machine Learning</h3>
+                        <ul class="space-y-2 text-left">
+                            <li class="flex items-center"><i class="fas fa-check text-purple-600 mr-3"></i>Scikit-learn</li>
+                            <li class="flex items-center"><i class="fas fa-check text-purple-600 mr-3"></i>TensorFlow</li>
+                            <li class="flex items-center"><i class="fas fa-check text-purple-600 mr-3"></i>Pandas</li>
+                            <li class="flex items-center"><i class="fas fa-check text-purple-600 mr-3"></i>Linear Regression</li>
+                            <li class="flex items-center"><i class="fas fa-check text-purple-600 mr-3"></i>Random Forest</li>
+                            <li class="flex items-center"><i class="fas fa-check text-purple-600 mr-3"></i>Neural Networks</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                        <i class="fas fa-code text-4xl text-green-600 mb-4"></i>
+                        <h3 class="text-xl font-bold mb-4">Development</h3>
+                        <ul class="space-y-2 text-left">
+                            <li class="flex items-center"><i class="fas fa-check text-green-600 mr-3"></i>Python</li>
+                            <li class="flex items-center"><i class="fas fa-check text-green-600 mr-3"></i>R</li>
+                            <li class="flex items-center"><i class="fas fa-check text-green-600 mr-3"></i>JavaScript</li>
+                            <li class="flex items-center"><i class="fas fa-check text-green-600 mr-3"></i>HTML/CSS</li>
+                            <li class="flex items-center"><i class="fas fa-check text-green-600 mr-3"></i>Git</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-20 px-6 bg-gray-100">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Projects</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden project-card">
+                        <div class="h-48 bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center">
+                            <i class="fas fa-chart-bar text-6xl text-white"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-3">Data Analysis Dashboard</h3>
+                            <p class="text-gray-600 mb-4">Interactive dashboard for visualizing complex datasets using Python and Plotly.</p>
+                            <div class="flex space-x-2">
+                                <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-sm">Python</span>
+                                <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-sm">Plotly</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden project-card">
+                        <div class="h-48 bg-gradient-to-br from-green-500 to-blue-600 flex items-center justify-center">
+                            <i class="fas fa-brain text-6xl text-white"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-3">ML Prediction Model</h3>
+                            <p class="text-gray-600 mb-4">Machine learning model for predictive analytics with 95% accuracy.</p>
+                            <div class="flex space-x-2">
+                                <span class="bg-purple-100 text-purple-800 px-2 py-1 rounded text-sm">Scikit-learn</span>
+                                <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded text-sm">Jupyter</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden project-card">
+                        <div class="h-48 bg-gradient-to-br from-purple-500 to-pink-600 flex items-center justify-center">
+                            <i class="fas fa-database text-6xl text-white"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-3">Database System</h3>
+                            <p class="text-gray-600 mb-4">Comprehensive database solution for data management and analysis.</p>
+                            <div class="flex space-x-2">
+                                <span class="bg-red-100 text-red-800 px-2 py-1 rounded text-sm">SQL</span>
+                                <span class="bg-gray-100 text-gray-800 px-2 py-1 rounded text-sm">PostgreSQL</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden project-card">
+                        <div class="h-48 bg-gradient-to-br from-blue-500 to-cyan-600 flex items-center justify-center">
+                            <i class="fas fa-network-wired text-6xl text-white"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-3">Decentralised Telemedicine Optimization</h3>
+                            <p class="text-gray-600 mb-4">Advanced system for optimizing decentralized telemedicine networks and improving healthcare accessibility.</p>
+                            <div class="flex space-x-2">
+                                <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-sm">Python</span>
+                                <span class="bg-cyan-100 text-cyan-800 px-2 py-1 rounded text-sm">Analytics</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden project-card">
+                        <div class="h-48 bg-gradient-to-br from-red-500 to-orange-600 flex items-center justify-center">
+                            <i class="fas fa-search text-6xl text-white"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-3">Monkey Pox Detection</h3>
+                            <p class="text-gray-600 mb-4">Machine learning model for early detection and classification of monkey pox using image analysis.</p>
+                            <div class="flex space-x-2">
+                                <span class="bg-red-100 text-red-800 px-2 py-1 rounded text-sm">TensorFlow</span>
+                                <span class="bg-orange-100 text-orange-800 px-2 py-1 rounded text-sm">Computer Vision</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden project-card">
+                        <div class="h-48 bg-gradient-to-br from-green-500 to-teal-600 flex items-center justify-center">
+                            <i class="fas fa-chart-line text-6xl text-white"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-3">Realtime Disease Surveillance</h3>
+                            <p class="text-gray-600 mb-4">Real-time monitoring and analysis system for disease outbreak detection and public health surveillance.</p>
+                            <div class="flex space-x-2">
+                                <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-sm">Real-time</span>
+                                <span class="bg-teal-100 text-teal-800 px-2 py-1 rounded text-sm">Surveillance</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-4xl font-bold mb-12 text-gray-800">Get In Touch</h2>
+                <p class="text-xl text-gray-600 mb-8">
+                    I'm always interested in new opportunities and collaborations in data science and other related roles.
+                </p>
+                <div class="grid md:grid-cols-3 gap-8 mb-12">
+                    <div class="text-center">
+                        <i class="fas fa-envelope text-3xl text-blue-600 mb-4"></i>
+                        <h3 class="font-bold mb-2">Email</h3>
+                        <p class="text-gray-600">r229440q@students.msu.ac.zw</p>
+                    </div>
+                    <div class="text-center">
+                        <i class="fas fa-phone text-3xl text-green-600 mb-4"></i>
+                        <h3 class="font-bold mb-2">Phone</h3>
+                        <p class="text-gray-600">0717092364</p>
+                    </div>
+                    <div class="text-center">
+                        <i class="fas fa-map-marker-alt text-3xl text-red-600 mb-4"></i>
+                        <h3 class="font-bold mb-2">Location</h3>
+                        <p class="text-gray-600">Gweru, Zimbabwe</p>
+                    </div>
+                </div>
+                <a href="https://wa.me/2630717092364" target="_blank" class="inline-block bg-blue-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-blue-700 transition-colors">
+                    Send Message
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Overlay for mobile menu -->
+    <div id="overlay" class="fixed inset-0 bg-black bg-opacity-50 z-30 hidden lg:hidden"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
